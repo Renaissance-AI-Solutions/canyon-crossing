@@ -2,7 +2,7 @@
 
 **An engineering test for AI models. One robot, one canyon, $10,000 in parts, two attempts.**
 
-**[Try it in your browser](https://renaissanceai.solutions/play/canyon-crossing/)** · [Read what the models read](BRIEF.md) · [Run it on a model](harness/README.md)
+**[Try it in your browser](https://renaissanceai.solutions/play/canyon-crossing/index.html)** · [Read what the models read](BRIEF.md) · [Run it on a model](harness/README.md)
 
 ![The workshop with one of the built-in test designs: a robot on a wheeled carrier at the edge of a red canyon, with the parts bill beside it](docs/workshop.jpg)
 
