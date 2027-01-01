@@ -1,0 +1,17 @@
+{
+  "name": "canyon-crossing",
+  "version": "1.0.0",
+  "description": "An engineering test for AI models: one $10,000 parts budget, one robot, one canyon, two attempts.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "repository": { "type": "git", "url": "git+https://github.com/Renaissance-AI-Solutions/canyon-crossing.git" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:runner": "python3 -m unittest harness.test_contest",
+    "test:browser": "node test/browser.mjs",
+    "audit": "node tools/audit.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "devDependencies": { "esbuild": "0.28.2", "playwright": "^1.60.0" }
+}

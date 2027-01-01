@@ -1,0 +1,69 @@
+[
+  {
+    "id": "01",
+    "final": {
+      "name": "Sunbird",
+      "cells": 6,
+      "angle": 27,
+      "wings": 3,
+      "pads": 2,
+      "brakes": 2
+    },
+    "gap": 50
+  },
+  {
+    "id": "02",
+    "final": {
+      "name": "Switchback",
+      "deck": 25,
+      "braces": 3,
+      "drive": 1
+    },
+    "gap": 50
+  },
+  {
+    "id": "03",
+    "final": {
+      "name": "Kestrel",
+      "pads": 4,
+      "brakes": 3,
+      "pulses": [
+        {
+          "at": 0,
+          "duration": 25,
+          "angle": 57
+        }
+      ]
+    },
+    "gap": 45
+  },
+  {
+    "id": "04",
+    "final": {
+      "name": "Flat Iron",
+      "cells": 7,
+      "angle": 40,
+      "pads": 3,
+      "brakes": 1
+    },
+    "gap": 45
+  },
+  {
+    "id": "05",
+    "final": {
+      "name": "Firefly",
+      "cells": 1,
+      "angle": 45,
+      "pads": 5,
+      "brakes": 3,
+      "pulses": [
+        {
+          "at": 0,
+          "duration": 13,
+          "angle": 45
+        }
+      ]
+    },
+    "gap": 40
+  }
+]
